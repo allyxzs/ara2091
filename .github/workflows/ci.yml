@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Tests
+        run: |
+          chmod +x bin/ara2091
+          cargo test
+          cargo build --release
+          ./bin/ara2091 --version
+      - name: Deterministic demo and example curation
+        run: |
+          ./bin/ara2091 demo
+          ./bin/ara2091 curate exemplo/obras.json
+      - name: Deterministic chart
+        run: |
+          ./bin/ara2091 grafico /tmp/ara2091-grafico.svg
+          diff assets/grafico.svg /tmp/ara2091-grafico.svg
