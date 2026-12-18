@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="522" viewBox="0 0 880 522">
+<style>.t{font:700 24px system-ui,sans-serif;fill:#ecfccb}.s{font:14px system-ui,sans-serif;fill:#a9c48a}.name{font:600 14px system-ui,sans-serif;fill:#d9f99d}.val{font:600 13px system-ui,sans-serif;fill:#ecfccb}</style>
+<rect width="880" height="522" rx="24" fill="#101604"/>
+<text x="36" y="44" class="t">ARA 2091 · Autonomous art studio</text>
+<text x="36" y="68" class="s">Overall score (lime) vs provenance risk (red), 0–100 · demo 2026-12-18</text>
+<text x="36" y="112" class="name">W4 · Curated Machine Garden</text>
+<rect x="270" y="92" width="419.2" height="16" rx="8" fill="#a3e635"/>
+<text x="699.2" y="105" class="val">79.1</text>
+<rect x="270" y="116" width="127.2" height="12" rx="6" fill="#f87171" opacity="0.85"/>
+<text x="407.2" y="126" class="val">24.0</text>
+<text x="36" y="176" class="name">W1 · Arm Study in Lime</text>
+<rect x="270" y="156" width="396.4" height="16" rx="8" fill="#a3e635"/>
+<text x="676.4" y="169" class="val">74.8</text>
+<rect x="270" y="180" width="84.8" height="12" rx="6" fill="#f87171" opacity="0.85"/>
+<text x="364.8" y="190" class="val">16.0</text>
+<text x="36" y="240" class="name">W2 · Plotter Coastlines</text>
+<rect x="270" y="220" width="393.3" height="16" rx="8" fill="#a3e635"/>
+<text x="673.3" y="233" class="val">74.2</text>
+<rect x="270" y="244" width="63.6" height="12" rx="6" fill="#f87171" opacity="0.85"/>
+<text x="343.6" y="254" class="val">12.0</text>
+<text x="36" y="304" class="name">W6 · Studio Assistant Etchings</text>
+<rect x="270" y="284" width="316.9" height="16" rx="8" fill="#a3e635"/>
+<text x="596.9" y="297" class="val">59.8</text>
+<rect x="270" y="308" width="169.6" height="12" rx="6" fill="#f87171" opacity="0.85"/>
+<text x="449.6" y="318" class="val">32.0</text>
+<text x="36" y="368" class="name">W3 · Dream Harvest 400</text>
+<rect x="270" y="348" width="218.4" height="16" rx="8" fill="#a3e635"/>
+<text x="498.4" y="361" class="val">41.2</text>
+<rect x="270" y="372" width="450.5" height="12" rx="6" fill="#f87171" opacity="0.85"/>
+<text x="730.5" y="382" class="val">85.0</text>
+<text x="36" y="432" class="name">W5 · First Print, Signed</text>
+<rect x="270" y="412" width="151.0" height="16" rx="8" fill="#a3e635"/>
+<text x="431.0" y="425" class="val">28.5</text>
+<rect x="270" y="436" width="386.9" height="12" rx="6" fill="#f87171" opacity="0.85"/>
+<text x="666.9" y="446" class="val">73.0</text>
+<text x="36" y="504" class="s">Local and private · fictional demo data · not legal advice on authorship</text>
+</svg>
